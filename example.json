@@ -1,0 +1,13 @@
+{
+  "current_values": {
+    "A": "60",
+    "B": "30",
+    "Cash": "10"
+  },
+  "target_weights": {
+    "A": "0.50",
+    "B": "0.40",
+    "Cash": "0.10"
+  },
+  "drift_threshold": "0.05"
+}

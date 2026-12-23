@@ -1,0 +1,35 @@
+{
+  "gross_notional_gap": "20.00",
+  "net_notional_gap": "0.00",
+  "rows": [
+    {
+      "asset": "A",
+      "current_value": "60",
+      "current_weight": "0.6",
+      "notional_gap_to_target": "-10.00",
+      "outside_threshold": true,
+      "target_weight": "0.50",
+      "weight_drift": "0.10"
+    },
+    {
+      "asset": "B",
+      "current_value": "30",
+      "current_weight": "0.3",
+      "notional_gap_to_target": "10.00",
+      "outside_threshold": true,
+      "target_weight": "0.40",
+      "weight_drift": "-0.10"
+    },
+    {
+      "asset": "Cash",
+      "current_value": "10",
+      "current_weight": "0.1",
+      "notional_gap_to_target": "0.00",
+      "outside_threshold": false,
+      "target_weight": "0.10",
+      "weight_drift": "0.00"
+    }
+  ],
+  "threshold": "0.05",
+  "total": "100"
+}
