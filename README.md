@@ -34,4 +34,6 @@ Requires Python 3.10+ only. Read from a JSON file or pipe JSON through stdin usi
 python -m unittest -v
 ```
 
+Fixtures are synthetic. No network calls or order placement; not investment, legal or tax advice.
+
 [MIT License](LICENSE).
